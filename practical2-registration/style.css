@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; max-width: 520px; margin: 30px auto; padding: 0 16px; }
+input, select { display: block; width: 100%; box-sizing: border-box; padding: 8px; margin: 4px 0 14px; }
+input[type="radio"] { display: inline; width: auto; }
+fieldset { margin-bottom: 14px; }
+button { padding: 10px 24px; background: #1f5c4a; color: white; border: none; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #888; padding: 8px; text-align: left; }

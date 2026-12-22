@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone number</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Enter 10 digits" required>
+
+    <label for="dob">Date of birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="male" required> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </fieldset>
+
+    <label for="course">Course</label>
+    <select id="course" name="course" required>
+      <option value="">Select a course</option>
+      <option>BTech CSE</option>
+      <option>BTech AIML</option>
+      <option>BCA</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Registered Students</h2>
+  <table>
+    <tr><th>Name</th><th>Roll Number</th><th>Course</th></tr>
+    <tr><td>Aman Verma</td><td>101</td><td>BTech CSE</td></tr>
+    <tr><td>Priya Singh</td><td>102</td><td>BTech AIML</td></tr>
+    <tr><td>Rahul Das</td><td>103</td><td>BCA</td></tr>
+  </table>
+</body>
+</html>
